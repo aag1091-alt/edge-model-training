@@ -19,11 +19,13 @@ The [qualification matrix](qualification-r18.md) defines the required evidence. 
 
 The links identify separate release locations. A repository may be empty while its artifacts are being prepared. The framework shares methods. Device training data and weights stay separate. Independent evaluation material is excluded.
 
-| Device tasks | Model repository | Training data |
-|---|---|---|
-| Switch configuration | [Model](https://huggingface.co/aag1091/edge-switch-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-switch-data) |
-| Photo management and camera settings | [Model](https://huggingface.co/aag1091/edge-camera-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-camera-data) |
-| Smart lighting | [Model](https://huggingface.co/aag1091/edge-lighting-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-lighting-data) |
-| Audio recorder settings | [Model](https://huggingface.co/aag1091/edge-recorder-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-recorder-data) |
-| Phone display settings | [Model](https://huggingface.co/aag1091/edge-phone-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-phone-data) |
-| Printer status and queued printing | [Model](https://huggingface.co/aag1091/edge-printer-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-printer-data) |
+| Device tasks | Model repository | Training data | Current release |
+|---|---|---|---|
+| Switch configuration | [Model](https://huggingface.co/aag1091/edge-switch-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-switch-data) | Classifier heads and 192 training records |
+| Photo management and camera settings | [Model](https://huggingface.co/aag1091/edge-camera-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-camera-data) | Library only · classifier heads and 96 training records |
+| Smart lighting | [Model](https://huggingface.co/aag1091/edge-lighting-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-lighting-data) | No artifact released |
+| Audio recorder settings | [Model](https://huggingface.co/aag1091/edge-recorder-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-recorder-data) | No artifact released |
+| Phone display settings | [Model](https://huggingface.co/aag1091/edge-phone-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-phone-data) | No artifact released |
+| Printer status and queued printing | [Model](https://huggingface.co/aag1091/edge-printer-model) | [Dataset](https://huggingface.co/datasets/aag1091/edge-printer-data) | No artifact released |
+
+The two historical releases contain fitted NumPy classifiers for frozen SmolLM2 135M features. They are separate from the proposed 1M and 5M experiments. Each model card describes its input features, output roles and archive checksum.
