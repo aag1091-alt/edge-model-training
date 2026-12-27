@@ -23,7 +23,7 @@ The probe creates a new `inputs/` directory, generates five training sequences a
 
 ## Optional Wire v2 preflight
 
-Use the [Wire v2 contract and tests](wire-v2/CONTRACT.md) to verify exact entry positions and independently pinned visible bytes. Direct R138 calls do not enforce this preflight.
+Use the [Wire v2 contract and tests](wire-v2/CONTRACT.md) to verify exact entry positions and independently pinned visible bytes. Direct R138 calls do not enforce this preflight. The optional [dry preparation entry](wire-v2/dry-v1/README.md) checks a committed snapshot and prepares batches without training.
 
 ## Use with a separate adapter
 
