@@ -6,6 +6,8 @@ Can a developer add a new device task with less engineering work by training on 
 
 ## Reusable evaluation tools
 
+[Role trainer v1](roles/v1/README.md) includes the training loop, a CPU smoke test and a dependency-free check of how inputs become batches. It accepts one device specification at a time. The smoke test uses random symbols. Evidence of useful predictions on two real device tasks is still outstanding.
+
 Run with Python 3.11 or later from this directory. The scripts require only the standard library and use hypothetical totals. No model training or device access occurs.
 
 ```sh

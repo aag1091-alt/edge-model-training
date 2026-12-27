@@ -1,0 +1,6 @@
+# Keep published byte digests stable on all platforms.
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+core/train.py -text whitespace=cr-at-eol
+probe.py -text whitespace=cr-at-eol
