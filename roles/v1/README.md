@@ -21,6 +21,10 @@ nice -n 10 python -I -B probe.py
 
 The probe creates a new `inputs/` directory, generates five training sequences and three unlabeled sequences, and checks six optimizer steps across two epochs. It checks the checkpoint digest and requires scores to match after a reload. The final line starts with `toy verified`. Use a new directory for each run. See `out/proof.json` for the step and batch hashes. File hashes can vary with the environment.
 
+## Optional Wire v2 preflight
+
+Use the [Wire v2 contract and tests](wire-v2/CONTRACT.md) to verify exact entry positions and independently pinned visible bytes. Direct R138 calls do not enforce this preflight.
+
 ## Use with a separate adapter
 
 The four inputs are `adapter.json`, `plan.json`, `train.json` and `roster.json`. See [probe.py](probe.py) for the complete input builder and [core/train.py](core/train.py) for validation. Positions are distinct zero-based indices into unpadded input. Labels follow that order and are present only in training. Groups cannot span the training and prediction sets. The caller is responsible for provenance and the semantic meaning of the group IDs.
